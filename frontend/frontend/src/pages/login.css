@@ -1,0 +1,507 @@
+.auth-page {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  background:
+    linear-gradient(135deg, rgba(8, 40, 62, 0.92), rgba(10, 124, 118, 0.84)),
+    radial-gradient(circle at 18% 18%, rgba(255, 255, 255, 0.2), transparent 30%),
+    #eef3f8;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.auth-card {
+  width: 100%;
+  max-width: 430px;
+  padding: 36px;
+  background: rgba(255, 255, 255, 0.94);
+  border: 1px solid rgba(255, 255, 255, 0.58);
+  border-radius: 8px;
+  box-shadow: 0 24px 70px rgba(3, 18, 31, 0.28);
+  backdrop-filter: blur(12px);
+}
+
+.auth-card--wide {
+  max-width: 520px;
+}
+
+.auth-brand {
+  margin: 0 0 10px;
+  color: #08756f;
+  font-size: 13px;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.auth-card h1 {
+  margin: 0;
+  color: #10233f;
+  font-size: 34px;
+  line-height: 1.15;
+}
+
+.auth-subtitle {
+  margin: 12px 0 24px;
+  color: #5e6b7d;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.auth-card input {
+  box-sizing: border-box;
+  width: 100%;
+  margin-bottom: 14px;
+  padding: 14px 15px;
+  border: 1px solid #cad6e4;
+  border-radius: 6px;
+  background: #ffffff;
+  font-size: 15px;
+}
+
+.auth-card input:focus {
+  outline: none;
+  border-color: #0a7c76;
+  box-shadow: 0 0 0 3px rgba(10, 124, 118, 0.12);
+}
+
+.auth-card button {
+  width: 100%;
+  margin-top: 6px;
+  padding: 14px 18px;
+  border: 0;
+  border-radius: 6px;
+  background: linear-gradient(135deg, #08756f, #102f52);
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.terms-check {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin: 2px 0 16px;
+  color: #5e6b7d;
+  font-size: 14px;
+  line-height: 1.45;
+}
+
+.terms-check input {
+  width: 16px;
+  height: 16px;
+  min-width: 16px;
+  margin: 2px 0 0;
+  accent-color: #0a7c76;
+}
+
+.terms-check a {
+  color: #0a7c76;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.password-rules {
+  display: grid;
+  gap: 6px;
+  margin: -4px 0 14px;
+  padding: 12px;
+  background: #f6fafc;
+  border: 1px solid #dce7ef;
+  border-radius: 6px;
+  color: #5e6b7d;
+  font-size: 13px;
+}
+
+.password-rules p {
+  margin: 0;
+  color: #10233f;
+  font-weight: 800;
+}
+
+.password-rules span::before {
+  content: "- ";
+}
+
+.password-rules .rule-ok {
+  color: #0a7c76;
+  font-weight: 800;
+}
+
+.auth-card button:hover {
+  background: linear-gradient(135deg, #08635e, #0b2748);
+}
+
+.auth-card button:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.auth-switch {
+  margin: 18px 0 0;
+  color: #5e6b7d;
+  text-align: center;
+}
+
+.auth-switch a {
+  color: #0a7c76;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.auth-links {
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-top: 18px;
+  color: #6b7788;
+  font-size: 13px;
+}
+
+.auth-links a,
+.trust-actions a {
+  color: #0a7c76;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.form-error,
+.status-message {
+  padding: 10px 12px;
+  border-radius: 6px;
+  font-weight: 700;
+}
+
+.form-error {
+  background: #ffe9e7;
+  color: #9d2b1f;
+}
+
+.status-message {
+  background: #e9f7f6;
+  color: #0a5f5a;
+}
+
+.donation-instructions {
+  display: grid;
+  grid-template-columns: 130px 1fr;
+  gap: 10px;
+  margin: 18px 0;
+  padding: 16px;
+  background: #f4f7fb;
+  border: 1px solid #dfe7f2;
+  border-radius: 8px;
+}
+
+.donation-page {
+  min-height: 100vh;
+  padding: 32px 18px;
+  background:
+    linear-gradient(135deg, rgba(8, 40, 62, 0.94), rgba(10, 124, 118, 0.84)),
+    #eef3f8;
+  color: #172033;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.donation-shell {
+  max-width: 1080px;
+  margin: 0 auto;
+}
+
+.donation-hero {
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+  align-items: stretch;
+  padding: 30px;
+  background: rgba(255, 255, 255, 0.96);
+  border: 1px solid rgba(255, 255, 255, 0.58);
+  border-radius: 8px;
+  box-shadow: 0 22px 60px rgba(3, 18, 31, 0.18);
+}
+
+.donation-hero h1 {
+  margin: 0;
+  color: #10233f;
+  font-size: 38px;
+  line-height: 1.12;
+}
+
+.donation-hero p {
+  max-width: 680px;
+  margin: 14px 0 0;
+  color: #5e6b7d;
+  font-size: 17px;
+  line-height: 1.6;
+}
+
+.campaign-meter {
+  min-width: 220px;
+  padding: 18px;
+  background: linear-gradient(135deg, #e8f7f5, #f8fbff);
+  border: 1px solid #cbe4e2;
+  border-radius: 8px;
+}
+
+.campaign-meter span,
+.campaign-meter small,
+.payment-details span {
+  display: block;
+  color: #5e6b7d;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.campaign-meter strong {
+  display: block;
+  margin: 8px 0;
+  color: #08756f;
+  font-size: 28px;
+}
+
+.donation-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  gap: 18px;
+  margin-top: 18px;
+}
+
+.donation-card {
+  padding: 24px;
+  background: rgba(255, 255, 255, 0.96);
+  border: 1px solid rgba(255, 255, 255, 0.58);
+  border-radius: 8px;
+  box-shadow: 0 18px 42px rgba(3, 18, 31, 0.14);
+}
+
+.donation-card h2 {
+  margin: 0 0 8px;
+  color: #10233f;
+  font-size: 22px;
+}
+
+.donation-muted {
+  margin: 0 0 18px;
+  color: #5e6b7d;
+  line-height: 1.5;
+}
+
+.payment-details {
+  display: grid;
+  gap: 12px;
+}
+
+.payment-details div,
+.safety-note {
+  padding: 15px;
+  background: #f6fafc;
+  border: 1px solid #dce7ef;
+  border-radius: 8px;
+}
+
+.payment-details strong {
+  display: block;
+  margin-top: 7px;
+  color: #10233f;
+  line-height: 1.45;
+}
+
+.safety-note {
+  margin-top: 16px;
+}
+
+.safety-note strong {
+  color: #08756f;
+}
+
+.safety-note p {
+  margin: 7px 0 0;
+  color: #5e6b7d;
+  line-height: 1.5;
+}
+
+.donation-form {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.donation-form input,
+.donation-form select,
+.donation-form textarea {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 13px 14px;
+  border: 1px solid #cad6e4;
+  border-radius: 6px;
+  background: #ffffff;
+  color: #172033;
+  font: inherit;
+}
+
+.donation-form textarea,
+.donation-form button {
+  grid-column: 1 / -1;
+}
+
+.donation-form input:focus,
+.donation-form select:focus,
+.donation-form textarea:focus {
+  outline: none;
+  border-color: #0a7c76;
+  box-shadow: 0 0 0 3px rgba(10, 124, 118, 0.12);
+}
+
+.donation-form button {
+  padding: 14px 18px;
+  border: 0;
+  border-radius: 6px;
+  background: linear-gradient(135deg, #08756f, #102f52);
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.donation-form button:hover {
+  background: linear-gradient(135deg, #08635e, #0b2748);
+}
+
+.trust-page {
+  min-height: 100vh;
+  padding: 32px 18px;
+  background:
+    linear-gradient(135deg, rgba(8, 40, 62, 0.94), rgba(10, 124, 118, 0.84)),
+    #eef3f8;
+  color: #172033;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.trust-shell {
+  max-width: 980px;
+  margin: 0 auto;
+}
+
+.trust-header,
+.trust-panel {
+  padding: 28px;
+  background: rgba(255, 255, 255, 0.95);
+  border: 1px solid rgba(255, 255, 255, 0.58);
+  border-radius: 8px;
+  box-shadow: 0 22px 60px rgba(3, 18, 31, 0.18);
+}
+
+.trust-header h1 {
+  margin: 0;
+  color: #10233f;
+  font-size: 38px;
+}
+
+.trust-header p {
+  max-width: 720px;
+  margin: 12px 0 0;
+  color: #5e6b7d;
+  font-size: 17px;
+  line-height: 1.6;
+}
+
+.policy-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin: 20px 0;
+}
+
+.policy-grid section,
+.flow-panel {
+  padding: 16px;
+  background: rgba(255, 255, 255, 0.94);
+  border: 1px solid rgba(220, 229, 239, 0.9);
+  border-radius: 8px;
+  box-shadow: 0 12px 28px rgba(3, 18, 31, 0.1);
+}
+
+.policy-grid h3 {
+  margin: 0 0 8px;
+  color: #10233f;
+}
+
+.policy-grid p,
+.flow-panel span {
+  margin: 0;
+  color: #5e6b7d;
+  line-height: 1.5;
+}
+
+.trust-panel h2 {
+  margin: 0 0 16px;
+  color: #10233f;
+}
+
+.trust-panel ol {
+  margin: 0;
+  padding-left: 22px;
+  color: #5e6b7d;
+  line-height: 1.7;
+}
+
+.trust-actions {
+  display: flex;
+  gap: 14px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 22px;
+}
+
+.trust-actions a {
+  padding: 11px 16px;
+  background: rgba(255, 255, 255, 0.96);
+  border: 1px solid rgba(255, 255, 255, 0.58);
+  border-radius: 6px;
+}
+
+.flow-panel {
+  display: grid;
+  gap: 8px;
+  margin-bottom: 18px;
+}
+
+@media (max-width: 520px) {
+  .auth-page {
+    padding: 16px;
+  }
+
+  .auth-card {
+    padding: 24px;
+  }
+
+  .auth-card h1 {
+    font-size: 28px;
+  }
+}
+
+@media (max-width: 720px) {
+  .policy-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .donation-hero,
+  .donation-grid,
+  .donation-form {
+    grid-template-columns: 1fr;
+  }
+
+  .donation-hero {
+    flex-direction: column;
+    padding: 24px;
+  }
+
+  .campaign-meter {
+    min-width: 0;
+  }
+
+  .donation-hero h1 {
+    font-size: 30px;
+  }
+}
