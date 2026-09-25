@@ -1,42 +1,36 @@
-mongodb-data/
-mongodb-logs/
-# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
-
-#the  credentials file
-/credentials.json
+# Environment variables and secrets
 .env
-/dist
-.env.example
-
-# dependencies
-/node_modules
-/.pnp
-.pnp.js
-
-# testing
-/coverage
-
-# production
-/build
-
-# misc
-.DS_Store
 .env.local
+.env.example
 .env.development.local
 .env.test.local
 .env.production.local
+credentials.json
+**/credentials.json
 
+# Dependencies
+node_modules/
+**/node_modules/
+.pnp
+.pnp.js
+
+# Production builds
+build/
+dist/
+**/build/
+**/dist/
+
+# Testing
+coverage/
+
+# MongoDB local data
+mongodb-data/
+mongodb-logs/
+
+# Logs
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 
-@"
-**/node_modules/
-**/build/
-backend/.env
-.env
-mongodb-data/
-mongodb-logs/
-npm-debug.log*
-"@ | Set-Content .gitignore
-
+# OS files
+.DS_Store
